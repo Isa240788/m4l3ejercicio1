@@ -1,0 +1,162 @@
+/* =========================
+   RESET GENERAL
+   Elimina márgenes y rellenos por defecto
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   ESTILO GENERAL DEL BODY
+   ========================= */
+body {
+    min-height: 100vh; /* Ocupa toda la altura de la pantalla */
+    background: linear-gradient(to top, #f9b1b1, #ab3838); /* Fondo degradado */
+    color: #fff; /* Color del texto */
+    display: flex; /* Centrado con flexbox */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+   ========================= */
+.container {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 15px;
+
+    width: 500px;
+    max-width: 90%; 
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+/* =========================
+   CONTENEDOR DE DOS COLUMNAS
+   ========================= */
+.contenido {
+    display: flex;          /* Coloca elementos en fila */
+    gap: 25px;              /* Espacio entre columnas */
+    margin-top: 20px;
+}
+
+/* =========================
+   COLUMNA IZQUIERDA (FORMULARIO)
+   ========================= */
+.formulario {
+    width: 50%;
+    padding: 20px;           /* Espacio interno */
+    border-radius: 10px;
+}
+
+/* =========================
+   COLUMNA DERECHA (RESULTADOS)
+   ========================= */
+.resultados {
+    width: 50%;
+    background-color: rgba(255, 255, 255, 0.10); /* Mismo fondo */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* =========================
+   BLOQUES DE RESULTADOS
+   ========================= */
+.bloque {
+    background-color: rgba(255, 255, 255, 0.12); /* Fondo suave */
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px; /* Espacio ENTRE bloques */
+}
+
+/* Títulos dentro de los bloques */
+.bloque h3 {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   TÍTULO PRINCIPAL
+   ========================= */
+h1 {
+    margin-bottom: 20px; /* Separación inferior */
+}
+
+/* =========================
+   MENSAJE DE INSTRUCCIONES
+   ========================= */
+.instrucciones {
+    margin-bottom: 15px;
+    font-size: 14px;
+    line-height: 1.4; /* Mejora la lectura */
+}
+
+/* =========================
+   TEXTO DEL FORMULARIO
+   ========================= */
+form p {
+    margin-top: 10px;
+}
+
+/* =========================
+   INPUTS DEL FORMULARIO
+   ========================= */
+input {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+}
+
+/* =========================
+   BOTONES
+   ========================= */
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    color: #ab3838;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Botón deshabilitado */
+button:disabled {
+    opacity: 0.5; /* Se ve apagado */
+    cursor: not-allowed;
+}
+
+/* =========================
+   DETALLE DE ALUMNOS
+   ========================= */
+#detalleAlumnos {
+    margin-top: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 14px;
+}
+
+/* Cada línea de alumno */
+#detalleAlumnos p {
+    margin: 5px 0;
+    color: #676767;
+}
+
+/* =========================
+   RESULTADO FINAL
+   ========================= */
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
